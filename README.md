@@ -53,6 +53,7 @@ A Flask-based web application that intelligently matches users with compatible r
 ├── train_cluster_model.py
 ├── roommate_pipeline.pkl
 ├── roomier.db
+├── requirements.txt
 ├── templates/
 │   ├── login.html
 │   ├── registration.html
